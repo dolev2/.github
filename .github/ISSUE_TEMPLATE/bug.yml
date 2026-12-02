@@ -3,6 +3,14 @@ description: תקלה שהתגלתה — בדרך כלל במשימה שכבר �
 title: ""
 labels: ["bug", "status:ready-to-execute"]
 body:
+  - type: textarea
+    id: one_line
+    attributes:
+      label: בשורה אחת
+      description: משפט אחד, במילים פשוטות - מה הבאג שובר. מוצג בהתקדמות של הספרינט ב-dolev-hub. אפשר להשאיר ריק.
+    validations:
+      required: false
+
   - type: input
     id: related
     attributes:
