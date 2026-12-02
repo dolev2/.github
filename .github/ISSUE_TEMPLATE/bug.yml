@@ -36,6 +36,14 @@ body:
       required: false
 
   - type: textarea
+    id: context
+    attributes:
+      label: הקשר / קישורים
+      description: "Claude כותב כאן את שורת \"מטרה בספרינט\", שמועתקת מהמשימה הקשורה. אפשר להשאיר ריק."
+    validations:
+      required: false
+
+  - type: textarea
     id: plan
     attributes:
       label: Plan
