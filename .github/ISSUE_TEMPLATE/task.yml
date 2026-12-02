@@ -4,6 +4,14 @@ title: ""
 labels: ["task", "status:explore"]
 body:
   - type: textarea
+    id: one_line
+    attributes:
+      label: בשורה אחת
+      description: משפט אחד, במילים פשוטות - מה אפשר יהיה לעשות כשהמשימה תיגמר. מוצג בהתקדמות של הספרינט ב-dolev-hub. אפשר להשאיר ריק.
+    validations:
+      required: false
+
+  - type: textarea
     id: goal
     attributes:
       label: מה רוצים
